@@ -14,30 +14,30 @@
 
 ---
 
-## 👋 About
+##  About
 
 I'm a computer science student at **Voorhees University** who learns by building. I take on projects that push past what I already know, with a focus on backend development, security, and clean, practical tools.
 
-## 🎯 Why Work With Me
+##  Why Work With Me
 
-- 📦 **I ship real software.** My authentication library is published on PyPI and available for anyone to install.
-- 🔐 **I care about security and structure.** I work with authentication, role-based access control, and data modeling.
-- 📈 **I keep growing.** I'm always building something harder than the last project, and I'm preparing for technical interviews through CodePath.
-- 🧭 **I'm a self-driven learner.** I've completed the Aspire Leaders Program and earned the Google AI Certificate.
+-  **I ship real software.** My authentication library is published on PyPI and available for anyone to install.
+-  **I care about security and structure.** I work with authentication, role-based access control, and data modeling.
+-  **I keep growing.** I'm always building something harder than the last project, and I'm preparing for technical interviews through CodePath.
+-  **I'm a self-driven learner.** I've completed the Aspire Leaders Program and earned the Google AI Certificate.
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🔑 [AUTHBARN](https://pypi.org/project/authbarn/)
+### [AUTHBARN](https://pypi.org/project/authbarn/)
 A Python module for authentication and role-based access control (RBAC), published on PyPI.
 
 `Python` `Authentication` `RBAC`
 
-### 🪟 Hover *(in progress)*
+### [Hover](https://github.com/Barndalion/hover)
 A Windows-native file explorer that lets you preview what's inside a file just by hovering over it, with no need to open it.
 
 `Windows` `File Systems` `Desktop App`
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 <picture>
@@ -57,13 +57,13 @@ A Windows-native file explorer that lets you preview what's inside a file just b
 | **Tools** | Git, GitHub, Linux, VS Code |
 | **Concepts** | REST APIs, Authentication, RBAC, Data Modeling |
 
-## 🎓 Certifications & Programs
+##  Certifications & Programs
 
 - Google AI Certificate
 - CodePath Intermediate Technical Interview Prep
 - Aspire Leaders Program
 
-## 🤝 Let's Connect
+##  Let's Connect
 
 I'm open to internships and opportunities to learn and contribute.
 
